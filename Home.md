@@ -1,7 +1,11 @@
-Welcome to the git-test wiki!
+Welcome to the git-test wiki!  
+
 I have to learn and master GIT so I can have it in my arsenal.  
+
 I have to see if this worked as an update from command line.  
-6/11/18- Just adding another update to see if I'm still connected.
+
+6/11/18- Just adding another update to see if I'm still connected.  
+
 Roses are red  
   Violets are blue  
          Sugar is sweet
